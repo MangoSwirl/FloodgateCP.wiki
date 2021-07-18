@@ -1,0 +1,2 @@
+# Welcome to FloodgateCP!
+FloodgateCP is an indev [Spigot](https://www.spigotmc.org/) plugin that adds Bedrock Edition forms from [Floodgate](https://github.com/GeyserMC/Floodgate) to [CommandPanels](https://www.spigotmc.org/resources/command-panels-custom-guis.67788/). This wiki should walk you through how to install, set up, and use the plugin.
