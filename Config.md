@@ -44,6 +44,7 @@ panels:
           type: URL
           texture: 'https://media-minecraftforum.cursecdn.com/attachments/170/896/635865881340253467.png'
 ```
+Refer to this example panel for information on each setting.
 
 ## Bedrock Counterparts
 Although in the config and in the plugin they are called panels, they are often better to think about as Bedrock Edition counterparts of panels. When a CommandPanel is opened for a Bedrock player, the panel's Bedrock counterpart, defined in this file, is opened instead. If there is no Bedrock counterpart defined in this file, no panel will open, and the `panel-not-available` message will be sent, by default "This panel is not supported on Bedrock Edition."
