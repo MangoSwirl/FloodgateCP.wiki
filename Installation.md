@@ -1,4 +1,3 @@
-# Installation
 ## Spigot
 Download the plugin [here](https://github.com/MangoSwirl/FloodgateCP/releases/latest) and put it into your plugins folder.
 ## BungeeCord or Velocity
