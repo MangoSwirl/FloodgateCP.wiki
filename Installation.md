@@ -4,7 +4,7 @@ Download the plugin [here](https://github.com/MangoSwirl/FloodgateCP/releases/la
 
 ### On ALL backend servers:
 - Install [Floodgate](https://github.com/GeyserMC/Floodgate/)
-- Use the same `key.pem` file as the proxy
+- Use the same `key.pem` file as the proxy (same between backend servers, too!)
 - Set `bungeecord` to `true` in your `spigot.yml`
 
 ### On on the proxy:
