@@ -1,5 +1,5 @@
 ## Spigot
-Download the plugin [here](https://github.com/MangoSwirl/FloodgateCP/releases/latest) and put it into your plugins folder.
+Download the plugin [here](https://github.com/MangoSwirl/FloodgateCP/releases/latest) and put it into your plugins folder. Restart the server when you are done.
 ## BungeeCord or Velocity
 
 ### On ALL backend servers:
@@ -15,3 +15,5 @@ Download the plugin [here](https://github.com/MangoSwirl/FloodgateCP/releases/la
 
 ### On all servers with [CommandPanels](https://www.spigotmc.org/resources/command-panels-custom-guis.67788/):
 - [Install FloodgateCP](https://github.com/MangoSwirl/FloodgateCP/releases/latest)
+---
+Restart all servers when you are done.
